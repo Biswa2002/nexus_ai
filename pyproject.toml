@@ -1,7 +1,7 @@
 [project]
 name = "nexus-ai"
 version = "0.1.0"
-description = "A FastAPI chat service powered by Google Gemini"
+description = "A FastAPI chat and ticket-analysis service powered by Google Gemini"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
